@@ -16,10 +16,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T13:36:30Z",
-            "open_issues": 275,
+            "open_issues": 280,
             "owner": "netbox-community",
             "repo": "netbox",
-            "stars": 21960,
+            "stars": 21969,
             "topics": [
               "cabling",
               "dcim",
@@ -50,7 +50,7 @@
             "open_issues": 204,
             "owner": "digitalocean",
             "repo": "doctl",
-            "stars": 3457,
+            "stars": 3456,
             "topics": [
               "cloud",
               "command-line",
@@ -390,7 +390,7 @@
             "open_issues": 204,
             "owner": "digitalocean",
             "repo": "doctl",
-            "stars": 3457,
+            "stars": 3456,
             "topics": [
               "cloud",
               "command-line",
@@ -524,7 +524,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:05:25.173Z",
+    "last_updated": "2026-11-29T14:07:43.410Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome DigitalOcean resources inspired by Awesome Sysadmin",
